@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta para Mãe</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#ffe5ec;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.carta{
+background:white;
+padding:40px;
+border-radius:20px;
+max-width:600px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h2>💌 Uma carta para você</h2>
+
+<p id="texto">
+Mãe, obrigado por tudo que você fez por mim.
+</p>
+
+<button onclick="continuar()">Continuar</button>
+
+<br><br>
+
+<a href="galeria.html">
+<button>Próxima página</button>
+</a>
+
+</div>
+
+<script>
+
+let mensagens=[
+"Mãe, obrigado por tudo que você fez por mim.",
+"Você sempre esteve ao meu lado.",
+"Seu amor mudou minha vida.",
+"Eu te amo muito ❤️"
+]
+
+let i=0
+
+function continuar(){
+i++
+if(i<mensagens.length){
+document.getElementById("texto").innerText=mensagens[i]
+}
+}
+
+</script>
+
+</body>
+</html>
